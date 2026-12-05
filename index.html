@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102a56">
+  <title>EquiLab — E-LKM & Evaluasi Kesetimbangan Kimia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="EquiLab beranda">
+      <span class="brand-mark"><span></span><span></span><span></span></span>
+      <span><b>equi<span>lab</span></b><small>CHEMISTRY LEARNING SPACE</small></span>
+    </a>
+    <nav class="desktop-nav">
+      <button class="nav-link active" data-view="home">Beranda</button>
+      <button class="nav-link" data-view="learn">Materi & Animasi</button>
+      <button class="nav-link" data-view="lkpd">E-LKM</button>
+      <button class="nav-link" data-view="evaluation">Evaluasi</button>
+      <button class="nav-link" data-view="guide">Panduan Guru</button>
+    </nav>
+    <div class="top-actions">
+      <span class="role-label">Mode pengguna</span>
+      <select id="roleSelect" aria-label="Pilih mode pengguna">
+        <option value="student">Siswa</option><option value="teacher">Guru</option>
+      </select>
+      <button class="mobile-menu" id="mobileMenu" aria-label="Buka menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="homeView" class="view active">
+      <div class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="pulse"></span> VIRTUAL LEARNING COMPANION · KELAS XI</div>
+          <h1>Kenali perubahan,<br><em>pahami kesetimbangan.</em></h1>
+          <p>Jelajahi pergeseran kesetimbangan ion ferri dan ion tiosianat. Amati perubahan warna, bayangkan interaksi partikel, lalu hubungkan dengan persamaan kimia.</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="startLkpd">Mulai E-LKM <span>→</span></button>
+            <button class="btn btn-glass" id="startLearn">Pelajari Materi ↗</button>
+            <a class="btn btn-glass" href="https://www.olabs.edu.in/?sub=73&brch=7&sim=423&cnt=1" target="_blank" rel="noopener">Buka Praktikum OLabs ↗</a>
+          </div>
+          <div class="hero-meta"><span>✦</span> Pendekatan Predict – Observe – Explain (POE)</div>
+        </div>
+        <div class="hero-art" aria-label="Ilustrasi kesetimbangan ion">
+          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+          <div class="beaker">
+            <div class="beaker-neck"></div><div class="liquid"><div class="wave"></div><div class="bubble b1"></div><div class="bubble b2"></div><div class="bubble b3"></div></div>
+            <div class="beaker-gloss"></div>
+          </div>
+          <div class="ion ion-fe">Fe³⁺</div><div class="ion ion-sc">SCN⁻</div><div class="ion ion-prod">FeSCN²⁺</div>
+          <div class="floating-note note-left"><span class="note-dot red"></span> Warna merah kompleks</div>
+          <div class="floating-note note-right"><span class="note-dot blue"></span> Kesetimbangan dinamis</div>
+          <div class="sparkle s1">✦</div><div class="sparkle s2">✧</div><div class="sparkle s3">✦</div>
+        </div>
+      </div>
+
+      <div class="quick-grid">
+        <article class="quick-card"><div class="quick-icon purple">⌁</div><div><b>POE terarah</b><p>Prediksi, amati, dan jelaskan hasil praktikum.</p></div><span class="card-arrow">↗</span></article>
+        <article class="quick-card"><div class="quick-icon coral">◉</div><div><b>Tiga representasi</b><p>Makroskopik, submikroskopik, dan simbolik.</p></div><span class="card-arrow">↗</span></article>
+        <article class="quick-card"><div class="quick-icon mint">✓</div><div><b>Evaluasi interaktif</b><p>Uji pemahaman dan dapatkan umpan balik.</p></div><span class="card-arrow">↗</span></article>
+      </div>
+
+      <section class="content-section">
+        <div class="section-heading"><div><span class="eyebrow dark">MULAI BELAJAR</span><h2>Alur kegiatanmu</h2></div><p>Gunakan OLabs untuk melakukan simulasi, lalu lengkapi lembar kerja dan evaluasi di EquiLab.</p></div>
+        <div class="journey">
+          <div class="journey-line"></div>
+          <div class="journey-step"><div class="step-number">01</div><div class="step-icon">🔬</div><h3>Praktikum OLabs</h3><p>Buka simulasi ion ferri dan tiosianat. Ikuti teori, prosedur, animasi, dan simulator.</p><a href="https://www.olabs.edu.in/?sub=73&brch=7&sim=423&cnt=1" target="_blank" rel="noopener">Buka OLabs ↗</a></div>
+          <div class="journey-step"><div class="step-number">02</div><div class="step-icon">📝</div><h3>Kerjakan E-LKM</h3><p>Catat prediksi dan hasil pengamatan, kemudian jelaskan dengan tiga level representasi.</p><button class="text-button" data-go="lkpd">Isi E-LKM →</button></div>
+          <div class="journey-step"><div class="step-number">03</div><div class="step-icon">🎯</div><h3>Kerjakan evaluasi</h3><p>Jawab soal untuk mengetahui pemahamanmu tentang pergeseran kesetimbangan.</p><button class="text-button" data-go="evaluation">Mulai evaluasi →</button></div>
+        </div>
+      </section>
+
+      <section class="reaction-banner">
+        <div><span class="eyebrow">REAKSI YANG DIPELAJARI</span><h2>Kesetimbangan ion ferri – tiosianat</h2><p>Ion ferri bereaksi dengan ion tiosianat membentuk kompleks berwarna merah.</p></div>
+        <div class="equation"><span>Fe³⁺(aq)</span><b>+</b><span>SCN⁻(aq)</span><b class="equilibrium">⇌</b><span class="product">FeSCN²⁺(aq)</span></div>
+      </section>
+    </section>
+
+    <section id="learnView" class="view">
+      <div class="page-heading"><div><span class="eyebrow dark">PUSAT MATERI INTERAKTIF</span><h1>Memahami <em>kesetimbangan kimia</em></h1><p>Pelajari konsep dasar, amati animasi tiga level representasi, dan hubungkan faktor pergeseran dengan sistem Fe³⁺–SCN⁻.</p></div><div class="teacher-icon">⚗️</div></div>
+      <div class="learning-grid">
+        <article class="learning-card wide">
+          <span class="eyebrow dark">KONSEP UTAMA</span><h2>Kesetimbangan bersifat dinamis</h2>
+          <p>Kesetimbangan kimia terjadi pada reaksi bolak-balik dalam sistem tertutup ketika laju reaksi maju sama dengan laju reaksi balik. Reaksi tetap berlangsung pada tingkat partikel, tetapi konsentrasi setiap zat relatif tetap.</p>
+          <div class="dynamic-demo"><div class="dynamic-side"><b>Reaksi maju</b><div class="moving-dots forward"><i></i><i></i><i></i><i></i></div></div><div class="dynamic-arrow">⇌</div><div class="dynamic-side"><b>Reaksi balik</b><div class="moving-dots reverse"><i></i><i></i><i></i><i></i></div></div><p>Kedua arah reaksi terus berlangsung dengan laju yang sama pada keadaan setimbang.</p></div>
+          <div class="concept-columns"><div><h3>Homogen</h3><p>Semua komponen kesetimbangan berada pada fase yang sama, misalnya seluruhnya berupa gas atau larutan.</p></div><div><h3>Heterogen</h3><p>Komponen kesetimbangan berada pada fase yang berbeda, misalnya padat dan gas.</p></div></div>
+        </article>
+        <article class="learning-card"><span class="eyebrow dark">TETAPAN KESETIMBANGAN</span><h2>Kc dan Kp</h2><p>Untuk reaksi umum <b>aA + bB ⇌ cC + dD</b>:</p><div class="formula">Kc = [C]<sup>c</sup>[D]<sup>d</sup> / [A]<sup>a</sup>[B]<sup>b</sup></div><p>Kp dinyatakan menggunakan tekanan parsial gas. Zat padat murni dan cairan murni tidak dimasukkan dalam bentuk tetapan kesetimbangan.</p><p><b>Catatan:</b> nilai K berubah jika suhu berubah, bukan karena penambahan konsentrasi atau katalis.</p></article>
+        <article class="learning-card"><span class="eyebrow dark">PRINSIP LE CHATELIER</span><h2>Sistem merespons gangguan</h2><p>Jika sistem setimbang diberi gangguan, sistem akan mengalami pergeseran yang mengurangi pengaruh gangguan tersebut hingga mencapai keadaan setimbang baru.</p><ul class="clean-list"><li>Konsentrasi: sistem merespons zat yang ditambah atau dikurangi.</li><li>Suhu: arah pergeseran bergantung pada sifat endoterm atau eksoterm reaksi.</li><li>Tekanan/volume: relevan terutama untuk sistem gas.</li><li>Katalis: mempercepat tercapainya kesetimbangan, tidak menggeser posisi kesetimbangan.</li></ul></article>
+      </div>
+      <section class="learning-card rep-lab">
+        <span class="eyebrow dark">ANIMASI INTERAKTIF</span><h2>Satu fenomena, tiga representasi</h2><p>Pilih kondisi untuk melihat bagaimana perubahan pada sistem Fe³⁺ + SCN⁻ ⇌ FeSCN²⁺ dijelaskan pada tingkat makroskopik, submikroskopik, dan simbolik.</p>
+        <div class="control-strip"><label for="repState">Kondisi sistem</label><select id="repState"><option value="eq">Kesetimbangan awal</option><option value="fe">Fe³⁺ ditambahkan</option><option value="scn">SCN⁻ ditambahkan</option><option value="remove">Fe³⁺ atau SCN⁻ dikurangi</option></select></div>
+        <div class="rep-legend"><span><i class="legend-dot fe-dot"></i> Fe³⁺ bebas</span><span><i class="legend-dot scn-dot"></i> SCN⁻ bebas</span><span><i class="legend-dot complex-dot"></i> FeSCN²⁺</span></div>
+        <div class="three-reps" id="threeReps">
+          <div class="rep-panel macro-panel"><div class="rep-label">01 · MAKROSKOPIK <span>APA YANG TERLIHAT?</span></div><div class="macro-scene"><div class="solution-visual" id="solutionVisual"><span></span><i></i><b class="liquid-label" id="liquidLabel">merah</b></div><div class="macro-observation"><small>OBSERVASI VISUAL</small><strong id="colorScale">Intensitas warna: sedang</strong><div class="color-scale"><i></i><i></i><i></i><i></i><i></i></div><small id="macroObservation">Larutan tampak merah.</small></div></div><h3 id="macroTitle">Warna merah stabil</h3><p id="macroText">Warna larutan dapat diamati langsung. Pada keadaan setimbang, intensitas warna relatif tetap.</p></div>
+          <div class="rep-panel sub-panel"><div class="rep-label">02 · SUBMIKROSKOPIK <span>APA YANG TERJADI PADA PARTIKEL?</span></div><div class="particle-legend"><span><i class="legend-dot fe-dot"></i> Fe³⁺</span><span><i class="legend-dot scn-dot"></i> SCN⁻</span><span><i class="legend-dot complex-dot"></i> FeSCN²⁺</span></div><div class="particle-stage" id="particleStage" aria-label="Model partikel bergerak"></div><div class="particle-counts"><span>Fe³⁺ <b id="countFe">2</b></span><span>SCN⁻ <b id="countScn">2</b></span><span>FeSCN²⁺ <b id="countComplex">2</b></span></div><h3 id="subTitle">Komposisi relatif setimbang</h3><p id="subText">Partikel terus bergerak; reaksi maju dan balik berlangsung dengan laju yang sama.</p></div>
+          <div class="rep-panel symbol-panel"><div class="rep-label">03 · SIMBOLIK <span>BAGAIMANA DITULISKAN?</span></div><div class="symbol-board"><div class="symbol-equation"><span>Fe³⁺(aq)</span><b>+</b><span>SCN⁻(aq)</span><b class="symbol-arrow" id="symbolArrow">⇌</b><span class="product">FeSCN²⁺(aq)</span></div><div class="symbol-flow"><span id="reactantFlow">reaktan</span><i id="symbolFlowArrow">⇌</i><span>produk</span></div></div><div class="direction-indicator" id="directionIndicator">Laju maju = laju balik</div><div class="symbol-formula">Kc = <span>[FeSCN²⁺]</span> / (<span>[Fe³⁺][SCN⁻]</span>)</div><h3 id="symbolTitle">Tidak ada pergeseran netto</h3><p id="symbolText">Pada keadaan setimbang, Qc = Kc.</p></div>
+        </div>
+        <div class="rep-connection" id="repConnection"><b>Hubungan ketiganya:</b> warna merah yang terlihat (makroskopik) berkaitan dengan jumlah relatif kompleks FeSCN²⁺ (submikroskopik), yang dinyatakan melalui persamaan reaksi dan Kc (simbolik).</div>
+        <div class="rep-note"><b>Catatan model:</b> animasi partikel dan skala warna merupakan model konseptual untuk membantu penalaran, bukan simulasi molekuler kuantitatif atau hasil pengukuran OLabs. Jumlah partikel yang ditampilkan bukan data eksperimen.</div>
+      </section>
+      <section class="learning-card factor-lab">
+        <span class="eyebrow dark">EKSPLORE FAKTOR PERGESERAN</span><h2>Apa pengaruh perubahan kondisi?</h2><div class="control-strip"><label for="factorSelect">Pilih faktor</label><select id="factorSelect"><option value="fe">Menambah Fe³⁺</option><option value="scn">Menambah SCN⁻</option><option value="less">Mengurangi salah satu reaktan</option><option value="heat">Menaikkan suhu</option><option value="pressure">Menaikkan tekanan pada sistem gas</option><option value="catalyst">Menambahkan katalis</option></select></div><div class="factor-answer" id="factorAnswer" aria-live="polite"><h3>Penambahan Fe³⁺</h3><p>Fe³⁺ merupakan reaktan. Penambahannya menyebabkan sistem bergeser ke kanan untuk mengonsumsi sebagian Fe³⁺ yang ditambahkan, sehingga pembentukan FeSCN²⁺ meningkat.</p><div class="factor-equation">Fe³⁺ + SCN⁻ <b>→</b> FeSCN²⁺</div></div>
+      </section>
+      <section class="learning-card tutorial-card">
+        <span class="eyebrow dark">PANDUAN PRAKTIKUM</span><h2>Mulai menggunakan OLabs</h2><p>Gunakan panduan berikut sebelum menjalankan simulasi. Tampilan dan nama tombol dapat sedikit berbeda sesuai versi halaman OLabs.</p>
+        <ol class="tutorial-steps"><li><b>Buka halaman simulasi</b><p>Klik tombol “Buka OLabs”. Pastikan perangkat terhubung ke internet dan halaman selesai dimuat.</p></li><li><b>Kenali bagian halaman</b><p>Baca bagian teori/pengenalan untuk memahami tujuan percobaan. Temukan bagian prosedur dan simulator yang disediakan.</p></li><li><b>Baca prosedur terlebih dahulu</b><p>Perhatikan bahan, perlakuan, dan urutan kerja yang tertulis di OLabs. Jangan langsung mengisi hasil sebelum melakukan pengamatan.</p></li><li><b>Jalankan simulator</b><p>Ikuti kontrol atau instruksi yang tersedia pada simulator. Lakukan satu perlakuan pada satu waktu agar perubahan dapat dibandingkan.</p></li><li><b>Amati dan catat</b><p>Catat warna awal, perlakuan yang dilakukan, perubahan warna, serta hasil lain yang benar-benar terlihat. Jangan menebak hasil yang tidak ditampilkan.</p></li><li><b>Kembali ke E-LKM</b><p>Gunakan hasil pengamatan untuk mengisi bagian Observe dan jelaskan hubungan ketiga level representasi pada bagian Explain.</p></li></ol>
+        <a class="btn btn-primary" href="https://www.olabs.edu.in/?sub=73&brch=7&sim=423&cnt=1" target="_blank" rel="noopener">Buka simulasi OLabs ↗</a>
+      </section>
+      <section class="learning-card"><span class="eyebrow dark">PENGAYAAN KONSEP</span><h2>Hal penting lainnya dalam kesetimbangan kimia</h2><div class="concept-columns"><div><h3>Kuosien reaksi (Qc)</h3><p>Bentuk perhitungannya sama dengan Kc, tetapi menggunakan konsentrasi pada kondisi saat itu. Qc dibandingkan dengan Kc untuk memprediksi arah reaksi netto.</p><ul><li>Qc &lt; Kc: reaksi netto ke kanan.</li><li>Qc &gt; Kc: reaksi netto ke kiri.</li><li>Qc = Kc: sistem setimbang.</li></ul></div><div><h3>Hubungan K dan arah reaksi</h3><p>K besar menunjukkan produk lebih dominan pada kesetimbangan; K kecil menunjukkan reaktan lebih dominan. Nilai K tidak langsung menyatakan cepat atau lambatnya reaksi.</p><h3>Kesetimbangan dan katalis</h3><p>Katalis mempercepat reaksi maju dan balik sehingga kesetimbangan tercapai lebih cepat.</p></div></div></section>
+    </section>
+
+    <section id="lkpdView" class="view">
+      <div class="page-heading">
+        <div><span class="eyebrow dark">LEMBAR KERJA PESERTA DIDIK DIGITAL</span><h1>E-LKM: Mengamati <em>pergeseran kesetimbangan</em></h1><p>Lengkapi setiap bagian secara berurutan. Jawaban tersimpan otomatis pada perangkat yang digunakan.</p></div>
+        <div class="progress-card"><div class="progress-ring" id="progressRing"><span id="progressPercent">0%</span></div><div><b>Progres E-LKM</b><small id="progressText">0 dari 5 bagian selesai</small></div></div>
+      </div>
+      <div class="lkpd-layout">
+        <aside class="step-sidebar">
+          <div class="sidebar-title">LANGKAH KEGIATAN</div>
+          <button class="step-tab active" data-step="0"><span>01</span><div><b>Identitas & tujuan</b><small>Persiapan belajar</small></div><i>›</i></button>
+          <button class="step-tab" data-step="1"><span>02</span><div><b>Predict</b><small>Membuat prediksi</small></div><i>›</i></button>
+          <button class="step-tab" data-step="2"><span>03</span><div><b>Observe</b><small>Mencatat pengamatan</small></div><i>›</i></button>
+          <button class="step-tab" data-step="3"><span>04</span><div><b>Explain</b><small>Menghubungkan representasi</small></div><i>›</i></button>
+          <button class="step-tab" data-step="4"><span>05</span><div><b>Kesimpulan</b><small>Refleksi akhir</small></div><i>›</i></button>
+          <div class="sidebar-tip"><span>💡</span><p><b>Tips belajar</b><br>Jangan langsung membuka jawaban. Tulis prediksimu terlebih dahulu sebelum menjalankan simulasi.</p></div>
+        </aside>
+        <div class="worksheet">
+          <div class="worksheet-top"><span class="worksheet-tag" id="stepTag">BAGIAN 01 / 05</span><span class="autosave">● Tersimpan otomatis</span></div>
+          <div id="stepContent"></div>
+          <div class="worksheet-footer"><button class="btn btn-light" id="prevStep" disabled>← Sebelumnya</button><button class="btn btn-primary" id="nextStep">Lanjutkan <span>→</span></button></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="evaluationView" class="view">
+      <div class="page-heading eval-heading"><div><span class="eyebrow dark">CEK PEMAHAMANMU</span><h1>Evaluasi <em>kesetimbangan kimia</em></h1><p>Jawab pertanyaan berikut berdasarkan praktikum dan kegiatan E-LKM yang telah kamu lakukan.</p></div><div class="quiz-badge">🎯 <b>10 Soal</b><small>Pilihan ganda</small></div></div>
+      <div class="quiz-layout">
+        <div class="quiz-main">
+          <div class="quiz-progress"><div><b id="questionCounter">PERTANYAAN 1 DARI 10</b><span id="quizProgressText">10% selesai</span></div><div class="progress-bar"><span id="quizProgressBar"></span></div></div>
+          <div id="questionArea"></div>
+          <div class="quiz-controls"><button class="btn btn-light" id="prevQuestion" disabled>← Kembali</button><button class="btn btn-primary" id="nextQuestion">Berikutnya →</button></div>
+        </div>
+        <aside class="quiz-aside"><div class="aside-illustration">🧠<span>✦</span></div><h3>Ingat konsep utamanya!</h3><p>Ketika konsentrasi salah satu komponen diubah, sistem kesetimbangan akan menyesuaikan diri untuk mengurangi pengaruh perubahan tersebut.</p><div class="mini-equation">Fe³⁺ + SCN⁻ ⇌ FeSCN²⁺</div><small>Kerjakan dengan teliti. Kamu bisa kembali ke soal sebelumnya.</small></aside>
+      </div>
+      <div id="resultPanel" class="result-panel hidden"></div>
+    </section>
+
+    <section id="guideView" class="view">
+      <div class="page-heading"><div><span class="eyebrow dark">RUANG PENDAMPING</span><h1>Panduan <em>untuk guru</em></h1><p>Informasi penggunaan media, alur pembelajaran, dan panduan penilaian.</p></div><div class="teacher-icon">👩‍🏫</div></div>
+      <div class="guide-grid">
+        <article class="guide-card"><span class="guide-icon">🧭</span><h3>Alur penggunaan</h3><ol><li>Guru mengarahkan siswa membuka simulasi OLabs.</li><li>Siswa membaca tujuan dan mengisi bagian Predict sebelum simulasi.</li><li>Siswa menjalankan simulasi dan mengisi tabel Observe.</li><li>Siswa menjawab Explain dengan menghubungkan tiga representasi.</li><li>Siswa mengerjakan evaluasi secara mandiri.</li></ol></article>
+        <article class="guide-card"><span class="guide-icon">📊</span><h3>Aspek yang dinilai</h3><ul><li>Ketepatan prediksi terhadap perubahan sistem.</li><li>Kelengkapan dan ketepatan data pengamatan.</li><li>Kemampuan menjelaskan perubahan warna pada tingkat makroskopik.</li><li>Kemampuan menjelaskan perubahan partikel pada tingkat submikroskopik.</li><li>Ketepatan persamaan reaksi dan penalaran simbolik.</li></ul></article>
+        <article class="guide-card"><span class="guide-icon">🔗</span><h3>Keterkaitan tiga representasi</h3><div class="representation-mini"><b>Makroskopik</b><span>Warna larutan</span></div><div class="representation-mini"><b>Submikroskopik</b><span>Interaksi dan jumlah relatif partikel</span></div><div class="representation-mini"><b>Simbolik</b><span>Persamaan reaksi dan Qc/Kc</span></div></article>
+        <article class="guide-card"><span class="guide-icon">🧪</span><h3>Catatan penggunaan OLabs</h3><p>Praktikum utama menggunakan simulasi OLabs “Mempelajari Pergeseran Kesetimbangan antara Ion Ferri dan Ion Tiosianat”. Bagian E-LKM meminta siswa mencatat hasil yang benar-benar terlihat pada simulator.</p><a class="btn btn-outline" href="https://www.olabs.edu.in/?sub=73&brch=7&sim=423&cnt=1" target="_blank" rel="noopener">Buka simulasi OLabs ↗</a></article>
+      </div>
+      <div class="teacher-note"><b>Catatan untuk guru</b><p>Nilai evaluasi dihitung otomatis pada browser siswa. Untuk penilaian penelitian, guru/peneliti perlu mengumpulkan hasil kerja siswa sesuai prosedur penelitian yang ditetapkan. Data yang tersimpan di browser tidak otomatis terkirim ke guru atau server.</p></div>
+    </section>
+  </main>
+
+  <footer><div class="footer-brand">equi<span>lab</span></div><p>Media pendamping pembelajaran kesetimbangan kimia · Kelas XI</p><span>Belajar kimia dengan memahami, bukan sekadar menghafal ✦</span></footer>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
